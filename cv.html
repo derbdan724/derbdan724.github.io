@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Dan's concise, print-ready developer CV.">
+  <title>Dan — CV</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="cv.js" defer></script>
+</head>
+<body class="cv-page">
+  <div class="cv-toolbar">
+    <a href="index.html">← <span data-cv="back">Back to portfolio</span></a>
+    <div style="display:flex;align-items:center;gap:14px">
+      <button class="language-switch" type="button" id="cv-language" aria-label="Switch language"><span id="cv-current">EN</span><span class="language-divider">/</span><span id="cv-other">ES</span></button>
+      <button class="cv-print" type="button" onclick="window.print()" data-cv="print">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="cv-sheet">
+    <div class="cv-topline"><span>DAN / CURRICULUM VITAE</span><span id="cv-date">2026</span></div>
+    <h1 class="cv-name">Dan</h1>
+    <p class="cv-role" data-cv="role">Aspiring Software Developer</p>
+    <p class="cv-summary" data-cv="summary">Early-stage software developer building foundations in web development and programming through self-directed learning and practical projects. Interested in creating useful, accessible web experiences and improving through feedback, experimentation and consistent practice.</p>
+    <div class="cv-contactline">
+      <a href="https://github.com/derbdan724" target="_blank" rel="noreferrer">github.com/derbdan724</a>
+      <a href="https://derbdan724.github.io/" target="_blank" rel="noreferrer">derbdan724.github.io</a>
+      <span data-cv="location">Location and contact details available on request</span>
+    </div>
+
+    <section class="cv-section">
+      <h2 data-cv="profileHeading">PROFILE</h2>
+      <div><p data-cv="profileText">I’m learning software development by building small projects, reading documentation and practising how to understand, debug and improve my code. I value clear communication, curiosity and steady progress.</p></div>
+    </section>
+
+    <section class="cv-section">
+      <h2 data-cv="skillsHeading">TECHNICAL SKILLS</h2>
+      <div class="cv-skill-lines">
+        <p><strong data-cv="skillWebLabel">Web:</strong> <span>HTML5, CSS3</span></p>
+        <p><strong data-cv="skillCodeLabel">Programming:</strong> <span>JavaScript, Python (learning)</span></p>
+        <p><strong data-cv="skillToolsLabel">Tools:</strong> <span>Git, GitHub, Visual Studio Code</span></p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2 data-cv="projectsHeading">PROJECT EXPERIENCE</h2>
+      <div class="cv-entry">
+        <h3 data-cv="projectTitle">Personal Portfolio Website</h3>
+        <p class="cv-meta">HTML5 · CSS3 · GitHub Pages | <span data-cv="projectDate">Personal project · In progress</span></p>
+        <p data-cv="projectText">Created and published a personal website to present my learning journey and work. Working on responsive layout, accessible structure, bilingual content and clear project documentation.</p>
+        <p style="margin-top:5px"><a href="https://github.com/derbdan724/derbdan724.github.io">Source code: github.com/derbdan724/derbdan724.github.io</a></p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2 data-cv="learningHeading">EDUCATION & LEARNING</h2>
+      <div class="cv-entry">
+        <h3 data-cv="learningTitle">Self-directed software development learning</h3>
+        <p data-cv="learningText">Ongoing study of web development, programming fundamentals, version control and practical software projects. Add completed courses, certificates or formal education here once verified.</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2 data-cv="languagesHeading">LANGUAGES</h2>
+      <div><p data-cv="languagesText">Add your spoken languages and honest proficiency levels here.</p></div>
+    </section>
+
+    <p class="cv-foot" data-cv="foot">This CV is a starter version. Update the details and remove any section that does not accurately describe you before sharing it.</p>
+  </main>
+</body>
+</html>
